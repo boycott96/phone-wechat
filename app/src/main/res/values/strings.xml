@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">微信 AI 回复</string>
+    <string name="subtitle">本机通知触发 · OpenAI 兼容接口</string>
+    <string name="permission_status">权限状态</string>
+    <string name="notification_listener_label">微信消息监听</string>
+    <string name="accessibility_label">微信 AI 自动回复</string>
+    <string name="accessibility_description">仅在有待发送回复时操作微信聊天输入框和发送按钮。</string>
+    <string name="enable_notification_access">开启通知读取权限</string>
+    <string name="enable_accessibility">开启自动发送权限</string>
+    <string name="enable_overlay">开启后台弹出界面权限</string>
+    <string name="overlay_help">Android 10 起禁止应用在后台启动界面。没有这个权限，收到消息时无法自动把微信拉到前台，自动发送只能退回成建议通知。</string>
+    <string name="ai_endpoint">AI 接口</string>
+    <string name="api_url_hint">接口地址，例如 https://api.openai.com/v1/chat/completions</string>
+    <string name="api_key_hint">API Key</string>
+    <string name="model_hint">模型名称</string>
+    <string name="prompt_hint">回复风格</string>
+    <string name="temperature_hint">temperature 0-2</string>
+    <string name="max_tokens_hint">max_tokens</string>
+    <string name="test_connection">测试连接</string>
+    <string name="testing_connection">正在测试…</string>
+    <string name="enable_listener">监听并生成回复</string>
+    <string name="enable_auto_send">生成后自动发送</string>
+    <string name="allowlist_hint">自动发送名单：每行一个联系人备注名，留空表示对所有私聊自动发送</string>
+    <string name="delay_hint">延迟秒数，0=立即</string>
+    <string name="cooldown_hint">冷却分钟，0=不限</string>
+    <string name="block_sensitive">涉及钱款/验证码时改为人工确认</string>
+    <string name="strict_chat_check">发送前校验聊天标题</string>
+    <string name="reply_mode_help">要完全无人工介入：延迟填 0、冷却填 0、名单留空、两个开关都关。关闭标题校验后只要页面底部有输入框就会发送，微信界面对不上时可能发错会话。群聊和非文本消息（图片/转账等）始终跳过。</string>
+    <string name="enable_diagnostics">诊断模式</string>
+    <string name="diagnostics_help">打开后把通知解析、发送决策、无障碍每一步写到下方日志区（不再弹系统通知）。首次真机联调请打开，能看出是没收到消息、被过滤，还是卡在填字/发送。</string>
+    <string name="diagnostics_log_title">诊断日志</string>
+    <string name="diagnostics_refresh">刷新日志</string>
+    <string name="diagnostics_clear">清空日志</string>
+    <string name="save_settings">保存设置</string>
+</resources>
